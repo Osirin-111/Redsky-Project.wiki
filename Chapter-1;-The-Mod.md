@@ -1,4 +1,3 @@
-# Home
 ## Table of Contents
 * [Home](https://github.com/Osirin-111/Redsky-Project/wiki/_new#home)
 * [Table of Contents](https://github.com/Osirin-111/Redsky-Project/wiki/_new#table-of-contents)
