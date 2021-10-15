@@ -1,5 +1,4 @@
 ## Table of Contents
-* [Home](https://github.com/Osirin-111/Redsky-Project/wiki/_new#home)
 * [Table of Contents](https://github.com/Osirin-111/Redsky-Project/wiki/_new#table-of-contents)
 * [Mod Explanation](https://github.com/Osirin-111/Redsky-Project/wiki/_new#mod-explanation)
 * [Where to go Next?](https://github.com/Osirin-111/Redsky-Project/wiki/_new#where-to-go-next)
